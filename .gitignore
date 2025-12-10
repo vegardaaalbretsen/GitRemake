@@ -1,0 +1,10 @@
+# Cargo build directory
+myGit/target/
+
+# Cargo.lock file (if not intended to be committed, e.g., in library crates)
+Cargo.lock
+
+# Editor backup files, temporary files, etc.
+*~
+*.bak
+*.swp
